@@ -1,33 +1,34 @@
-class Solution {
-public:
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode(int x) : val(x), left(NULL), right(NULL) {}
+ * };
+ */
+class Solution{
+ public:
     TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
-
-        // Base case
         if (root == NULL) {
             return NULL;
         }
 
-        // If current node is p or q
-        if (root == p || root == q) {
+        if (root->val == p->val || root->val == q->val) {
             return root;
         }
 
-        // Search in left subtree
-        TreeNode* left = lowestCommonAncestor(root->left, p, q);
+        TreeNode* leftLCA = lowestCommonAncestor(root->left, p, q);
+        TreeNode* rightLCA = lowestCommonAncestor(root->right, p, q);
 
-        // Search in right subtree
-        TreeNode* right = lowestCommonAncestor(root->right, p, q);
-
-        // If both sides return a node
-        if (left != NULL && right != NULL) {
+        if (leftLCA && rightLCA) {
             return root;
         }
-
-        // Otherwise return the non-NULL result
-        if (left != NULL) {
-            return left;
+        else if (leftLCA != NULL) {
+            return leftLCA;
         }
-
-        return right;
+        else {
+            return rightLCA;
+        }
     }
 };
