@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1929-concatenation-of-array) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
 ## Counting
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -382,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 ## Algorithm X
 |  |
 | ------- |
@@ -416,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/MahiJoshi27/Leetcode-Solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
